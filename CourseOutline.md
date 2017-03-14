@@ -15,6 +15,8 @@
 
 - Functions
 - Advanced Functions
+- Error handing
+- Testing your code
 - Authoring Help
 - Best Practices
 - Community Resources
