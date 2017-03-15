@@ -1,6 +1,16 @@
-## Course Outline
+# Course Outline
 
-### Intro to PowerShell
+## Intro to PowerShell
+
+* Running PowerShell
+  * Launching the shell
+  * Execution Policy
+  * Profile
+* Running Commands
+  * Intro to cmdlets
+  * Getting Help
+  * Intro to the Pipeline
+  
 
 - Running Commands
 - Using Help
