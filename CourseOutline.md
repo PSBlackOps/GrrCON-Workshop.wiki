@@ -2,6 +2,7 @@
 
 ## Intro to PowerShell
 
+* What is PowerShell?
 * Running PowerShell
   * Launching the shell
   * Execution Policy
@@ -10,16 +11,10 @@
   * Intro to cmdlets
   * Getting Help
   * Intro to the Pipeline
-  
-
-- Running Commands
-- Using Help
-- Syntax / Pipeline
-    - Variables
-    - Verbs / Noun
-- CIM/WMI
-- Remote Registry
-- WinRM
+* Writing Scripts
+  * Variables, Operators, Conditionals
+  * Everything is an Object
+* Sorting, Selecting, Filtering
 
 ## PowerShell Tool Making
 
