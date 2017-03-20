@@ -18,15 +18,15 @@
 
 ## PowerShell Tool Making
 
-- Functions
-- Advanced Functions
-- Error handing
-- Testing your code
-- Authoring Help
-- Best Practices
-- Community Resources
-    - Style Guide (PoshCode)
-    - PSScriptAnalyzer
-    - Pester
-    - ISESteroids
-    - Other popular IDE's
+* Functionss
+* Advanced Functions
+* Error handing
+* Testing your code
+* Authoring Help
+* Best Practices
+* Community Resources
+    * Style Guide (PoshCode)
+    * PSScriptAnalyzer
+    * Pester
+    * ISESteroids
+    * Other popular IDE's
