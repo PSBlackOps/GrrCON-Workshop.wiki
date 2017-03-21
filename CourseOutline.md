@@ -12,7 +12,17 @@
   * Getting Help
   * Intro to the Pipeline
 * Writing Scripts
-  * Variables, Operators, Conditionals
+  * Variables
+    * Integers
+    * Floating Point
+    * String
+    * New-Variable
+    * Test-Path for Variable
+    * Type Constrained Variables
+    * Other Variable Naming
+    * Constant / Read Only Variables 
+  * Operators
+  * Conditionals
   * Everything is an Object
 * Sorting, Selecting, Filtering
 
