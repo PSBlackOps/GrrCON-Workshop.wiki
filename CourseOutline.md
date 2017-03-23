@@ -22,6 +22,12 @@
     * Other Variable Naming
     * Constant / Read Only Variables 
   * Operators
+    * Arithmetic Operators
+    * Assignment Operators
+    * Comparison Operators
+    * Containment Operators
+    * Pattern-matching and text-manipulation operators
+    * Logical and Bitwise Operators
   * Conditionals
   * Everything is an Object
 * Sorting, Selecting, Filtering
