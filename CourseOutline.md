@@ -3,6 +3,8 @@
 ## Intro to PowerShell
 
 * What is PowerShell?
+  * Built on .NET
+  * Everything's an Object!
 * Running PowerShell
   * Launching the shell
   * Execution Policy
@@ -12,6 +14,8 @@
   * Getting Help
   * Intro to the Pipeline
 * Writing Scripts
+  * Scripts have a .ps1 extension
+  * Execution Policy defaults to disallow running of scripts
   * Variables
     * Integers
     * Floating Point
@@ -20,7 +24,7 @@
     * Test-Path for Variable
     * Type Constrained Variables
     * Other Variable Naming
-    * Constant / Read Only Variables 
+    * Constant / Read Only Variables
   * Operators
     * Arithmetic Operators
     * Assignment Operators
@@ -29,7 +33,6 @@
     * Pattern-matching and text-manipulation operators
     * Logical and Bitwise Operators
   * Conditionals
-  * Everything is an Object
 * Sorting, Selecting, Filtering
 
 ## PowerShell Tool Making
