@@ -7,12 +7,12 @@ Core concepts should be on slides, but expansion of those concepts will be done 
 1. Launching PowerShell
 2. Getting help/exploring Commands
 3. Basic Syntax
-  * Variables
-  * Comparison Operators
-  * Arithmetic Operators
-  * Matching Operators
-  * Loops
-  * Splatting
+    * Variables
+    * Comparison Operators
+    * Arithmetic Operators
+    * Matching Operators
+    * Loops
+    * Splatting
 4. Hashtables & Arrays
 5. Remoting
 6. WMI
@@ -24,9 +24,9 @@ Core concepts should be on slides, but expansion of those concepts will be done 
 # Exercises
 1. Updating Help (locally, possibly no internet)
 2. Get-ChildItem
-  * verb-noun
-  * positional parameters
-  * filter
+    * verb-noun
+    * positional parameters
+    * filter
 3.
 
 # Ending Projects
