@@ -22,6 +22,7 @@ Core concepts should be on slides, but expansion of those concepts will be done 
 10. Writing Scripts
     1. Functions vs. Advanced Functions
     2. Comment-based help
+    3. Writing code for sharing
 
 
 # Exercises
