@@ -6,35 +6,45 @@ Core concepts should be on slides, but expansion of those concepts will be done 
 # Core Concepts
 1. Launching PowerShell
 2. Getting help/exploring Commands
-3. Intro to Editors
-4. Basic Syntax
+3. Everything's an object
+4. Intro to Editors
+5. Basic Syntax
     * Variables
     * Comparison Operators
     * Arithmetic Operators
     * Matching Operators
     * Loops
     * Splatting
-5. Hashtables, Arrays, and Custom Objects
-6. Remoting
-7. WMI
-8. Registry
-9. .NET
-10. Writing Scripts
+6. Hashtables, Arrays, and Custom Objects
+7. Remoting
+8. WMI
+9. Registry
+10. .NET
+11. Writing Scripts
     1. Functions vs. Advanced Functions
     2. Comment-based help
     3. Writing code for sharing
-
+12. Project
+    1. Persistence with PowerShell
+        * Registry
+        * File
+        * WMI 
+        * Scheduled Task
+    2. I dunno, forensication?
 
 # Exercises
-1. Updating Help (locally, possibly no internet)
-2. Get-ChildItem
+1. Launching PowerShell
+    * Create a profile
+    * Get/Set Execution Policy
+2. Updating Help (locally, possibly no internet)
+3. Get-ChildItem
     * verb-noun
     * positional parameters
     * filtering
-3. Intro to Editors - Interactive Development
+4. Intro to Editors - Interactive Development
     * PowerShell ISE
     * VS Code
-4. Basic syntax:
+5. Basic syntax:
     * Assign variables
     * Compare variables
         * -eq
