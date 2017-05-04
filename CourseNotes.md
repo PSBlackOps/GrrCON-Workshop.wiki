@@ -6,19 +6,22 @@ Core concepts should be on slides, but expansion of those concepts will be done 
 # Core Concepts
 1. Launching PowerShell
 2. Getting help/exploring Commands
-3. Basic Syntax
+3. Intro to Editors
+4. Basic Syntax
     * Variables
     * Comparison Operators
     * Arithmetic Operators
     * Matching Operators
     * Loops
     * Splatting
-4. Hashtables & Arrays
-5. Remoting
-6. WMI
-7. Registry
-8. Intro to Editors
-9. Writing Scripts
+5. Hashtables, Arrays, and Custom Objects
+6. Remoting
+7. WMI
+8. Registry
+9. .NET
+10. Writing Scripts
+    1. Functions vs. Advanced Functions
+    2. Comment-based help
 
 
 # Exercises
@@ -26,10 +29,34 @@ Core concepts should be on slides, but expansion of those concepts will be done 
 2. Get-ChildItem
     * verb-noun
     * positional parameters
-    * filter
-3.
+    * filtering
+3. Intro to Editors - Interactive Development
+    * PowerShell ISE
+    * VS Code
+4. Basic syntax:
+    * Assign variables
+    * Compare variables
+        * -eq
+        * -like
+        * -match
+        * -contains
+        * -gt
+        * -ge
+        * -lt
+        * -le
+        * -is
+        * ...you get the picture
+5. Hashtables, Arrays, and Custom Objects
+    * Hashtables 
+        * Create a hashtable
+        * Enumerate hashtable
+        * Add hashtable item
+    * Arrays
+        * Create an array
+        * Add array items
+    * 
 
-# Ending Projects
+# Class Projects
 1. Write a Persistence mechanism multiple ways
 2. Get information about a remote host
   * Use remoting
