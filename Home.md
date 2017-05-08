@@ -11,7 +11,7 @@ Once core concepts are covered, the class will work together one 1 of 2 projects
 (class choice).
 
 ## What Topics Will be Covered?
-An [outline](https://github.com/PSBlackOps/GrrCON-Workshop/wiki/CourseNotes) is
+An [outline](https://github.com/PSBlackOps/GrrCON-Workshop/wiki/Outline) is
 available, which lists the concepts and exercises being that will be presented
 in the course.  
 
