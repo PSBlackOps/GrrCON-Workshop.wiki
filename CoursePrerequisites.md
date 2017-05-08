@@ -1,4 +1,4 @@
-## Course Prerequisites
+# Course Prerequisites
 
 VMWare Player / Workstation
 

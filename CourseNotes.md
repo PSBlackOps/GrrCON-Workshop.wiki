@@ -24,7 +24,8 @@ Core concepts should be on slides, but expansion of those concepts will be done 
     1. Functions vs. Advanced Functions
     2. Comment-based help
     3. Writing code for sharing
-12. Project
+12. Testing Scripts & Test-driven Development
+13. Project
     1. Persistence with PowerShell
         * Registry
         * File
