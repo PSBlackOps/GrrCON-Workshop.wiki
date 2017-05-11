@@ -1,9 +1,11 @@
 # The Spirit of 'The Class'
+
 Overall, the class should not be death by PowerPoint. One of the best ways to learn new concepts is by doing and playing. The course, therefore, should be structured around "Try-it Times" and getting the classroom involved.
 
 Core concepts should be on slides, but expansion of those concepts will be done in code taken from the course repository on GitHub.
 
-# Core Concepts
+## Core Concepts
+
 1. Launching PowerShell
 2. Getting help/exploring Commands
 3. Everything's an object
@@ -33,7 +35,8 @@ Core concepts should be on slides, but expansion of those concepts will be done 
         * Scheduled Task
     2. I dunno, forensication?
 
-# Exercises
+## Exercises
+
 1. Launching PowerShell
     * Create a profile
     * Get/Set Execution Policy
@@ -58,7 +61,7 @@ Core concepts should be on slides, but expansion of those concepts will be done 
         * -le
         * -is
         * ...you get the picture
-5. Hashtables, Arrays, and Custom Objects
+6. Hashtables, Arrays, and Custom Objects
     * Hashtables 
         * Create a hashtable
         * Enumerate hashtable
@@ -69,6 +72,7 @@ Core concepts should be on slides, but expansion of those concepts will be done 
     * 
 
 # Class Projects
+
 1. Write a Persistence mechanism multiple ways
 2. Get information about a remote host
   * Use remoting
